@@ -25,7 +25,7 @@ export const Pokemon = ()=>{
             // console.log(detailedPokemonData);
 
             const detailedPokemonResponses = await Promise.all(detailedPokemonData);
-            console.log(detailedPokemonResponses);
+            // console.log(detailedPokemonResponses);
             setPokemon(detailedPokemonResponses);
             setLoading(false);
             
